@@ -11,14 +11,14 @@ function App() {
   return (
     <div className='md:w-[32rem] sm:w-[90%] h-[27rem] bg-white p-[3rem] rounded-xl'>
       <div className=' w-full h-full flex gap-3 flex-col'>
-        <h1 className='text-2xl font-bold text-primary'>Enter Your Password</h1>
+        <h1 className='text-xl md:text-2xl font-bold text-primary'>Enter Your Password</h1>
 
         <div className='flex items-center gap-4'>
           <img src={userIcon} className='w-[5rem] h-[5rem] rounded-full'/>
 
           <div>
-            <p className='text-sm font-medium text-primary'>Business Account</p>
-            <p className='text-md font-bold text-primary'>Day One Codes</p>
+            <p className='text-xs md:text-sm font-medium text-primary'>Business Account</p>
+            <p className='text-sm md:text-md font-bold text-primary'>Day One Codes</p>
           </div>
         </div>
 
